@@ -1,2 +1,2 @@
 # python_code
-Pytho_codes
+Este repositor é destinado aos exercício de Python
